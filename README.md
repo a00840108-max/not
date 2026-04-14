@@ -84,7 +84,7 @@ usando tu cuenta.
 1. En el dashboard de EmailJS ve a **Account → Security**
 2. En **Allowed Origins**, agrega únicamente tu dominio de GitHub Pages:
    ```
-   https://TU_USUARIO.github.io
+   https://a00840108-max.github.io
    ```
 3. Guarda. A partir de ese momento, cualquier petición desde otro origen
    será rechazada automáticamente por EmailJS.
@@ -169,7 +169,7 @@ git add .
 git commit -m "feat: portafolio con sistema de notificaciones"
 
 # 2. Crea un repositorio en GitHub (sin README) y conéctalo
-git remote add origin https://github.com/TU_USUARIO/mi-portafolio.git
+git remote add origin https://github.com/a00840108-max/mi-portafolio.git
 git branch -M main
 git push -u origin main
 ```
@@ -193,7 +193,7 @@ Antes de activar Pages, agrega las credenciales de EmailJS como Secrets:
 2. En **Source** selecciona: **GitHub Actions**
 3. Haz un push cualquier a `main` (o re-corre el workflow manualmente)
 4. El pipeline genera `config.js` con los secrets y despliega el sitio
-5. Tu sitio estará en `https://TU_USUARIO.github.io/mi-portafolio`
+5. Tu sitio estará en `https://a00840108-max.github.io/mi-portafolio`
 
 > El workflow vive en `.github/workflows/deploy.yml` y se ejecuta automáticamente
 > en cada push a `main`.
